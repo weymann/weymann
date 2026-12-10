@@ -2,18 +2,30 @@
 
 # It's just me, myself and AI
 
-I build AI-native software and open smart-energy infrastructure.
+I build AI-native software and open smart-energy infrastructure — as **Head of [Ex Machina Ops](https://github.com/ex-machina-ops)**, my AI co-authors, different LLMs take turns, including locally hosted ones on a local hosted AI server, so sensitive work never leaves the house.
 
 ---
 
 ### 🎯 Focus
 
-| Area | Focus |
-| --- | --- |
-| 🤖 **Agentic AI Development** | Full-stack software built with [Claude agents](https://github.com/weymann/openhab-claude) and [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness); self-hosted LLMs via [sglang](https://github.com/sgl-project/sglang) keep sensitive work local. |
-| ⚡ **Energy Intelligence** | [Home Energy Management](https://github.com/weymann/openhab-addons/tree/curves/bundles/org.openhab.binding.curves) driven by [ML forecasts](https://tribuo.org/) for household, HVAC and EV load. |
-| 🔁 **Agentic Workflows** | [Personal agent workflows](https://github.com/weymann/dsh-playground) for finance, taxes and software portfolio upkeep. |
-| 🏠 **openHAB Contributor** | Official add-ons for **PV** ([E3DC](https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.modbus.e3dc), [Solarforecast](https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.solarforecast), [Tibber](https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.tibber), [ENTSO-E](https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.entsoe)), **HVAC** ([MELCloud](https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.melcloud)), **Mobility** ([MercedesMe](https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.mercedesme)), **Appliances** ([Dirigera](https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.dirigera)) and **Wellness** ([MSpa](https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.mspa)) — plus [UI widgets](https://github.com/weymann/openhab-widgets). |
+<table>
+  <tr>
+    <td>🤖 <b>Agentic AI Development</b></td>
+    <td>Full-stack software built with <a href="https://github.com/weymann/openhab-claude">Claude agents</a> and <a href="https://github.com/deepseek-ai/deepseek-harness">DeepSeek Harness</a>; self-hosted LLMs via <a href="https://github.com/sgl-project/sglang">sglang</a> keep sensitive work local.</td>
+  </tr>
+  <tr>
+    <td>⚡ <b>Energy Intelligence</b></td>
+    <td><a href="https://github.com/weymann/openhab-addons/tree/curves/bundles/org.openhab.binding.curves">Home Energy Management</a> driven by <a href="https://tribuo.org/">ML forecasts</a> for household, HVAC and EV load.</td>
+  </tr>
+  <tr>
+    <td>🔁 <b>Agentic Workflows</b></td>
+    <td><a href="https://github.com/weymann/dsh-playground">Personal agent workflows</a> for finance, taxes and software portfolio upkeep.</td>
+  </tr>
+  <tr>
+    <td>🏠 <b>openHAB Contributor</b></td>
+    <td>Official add-ons for <b>PV</b> (<a href="https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.modbus.e3dc">E3DC</a>, <a href="https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.solarforecast">Solarforecast</a>, <a href="https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.tibber">Tibber</a>, <a href="https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.entsoe">ENTSO-E</a>), <b>HVAC</b> (<a href="https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.melcloud">MELCloud</a>), <b>Mobility</b> (<a href="https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.mercedesme">MercedesMe</a>), <b>Appliances</b> (<a href="https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.dirigera">Dirigera</a>) and <b>Wellness</b> (<a href="https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.mspa">MSpa</a>) — plus <a href="https://github.com/weymann/openhab-widgets">UI widgets</a>.</td>
+  </tr>
+</table>
 
 ---
 
