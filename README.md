@@ -30,6 +30,14 @@ I build AI-native software and open smart-energy infrastructure — as **Head of
 ---
 
 <div align=center>
-  <img width=390 src="https://github-stats-extended.vercel.app/api?username=weymann&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true" alt="Weymann GitHub Stats" />
-  <img width=350 src="https://streak-stats.demolab.com?user=weymann" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=weymann&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=weymann&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true" />
+    <img width=390 src="https://github-stats-extended.vercel.app/api?username=weymann&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true" alt="Weymann GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=weymann&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=weymann" />
+    <img width=350 src="https://streak-stats.demolab.com?user=weymann" alt="Weymann GitHub Streak" />
+  </picture>
 </div>
