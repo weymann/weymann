@@ -1,6 +1,6 @@
 ![alt text](img/IntoTheUnknownKamera.png)
 
-# It's just me, myself and AI
+# It's just me, myself and [AI](https://www.youtube.com/watch?v=zR9AlcgL6_0&t=55s)
 
 I build AI-native software and open smart-energy infrastructure — as **Head of [Ex Machina Ops](https://github.com/ex-machina-ops)**, my AI co-authors, different LLMs take turns, including locally hosted ones on a local hosted AI server, so sensitive work never leaves the house.
 
