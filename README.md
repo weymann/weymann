@@ -36,8 +36,8 @@ I build AI-native software and open smart-energy infrastructure — as **Head of
     <img width=390 src="https://github-stats-extended.vercel.app/api?username=weymann&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true" alt="Weymann GitHub Stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=weymann&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&v=20261220" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=weymann&v=20261220" />
-    <img width=350 src="https://streak-stats.demolab.com?user=weymann&v=20261220" alt="Weymann GitHub Streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=weymann&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&v=20261225" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=weymann&v=20261225" />
+    <img width=350 src="https://streak-stats.demolab.com?user=weymann&v=20261225" alt="Weymann GitHub Streak" />
   </picture>
 </div>
