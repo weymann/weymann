@@ -1,0 +1,46 @@
+name: Refresh widget cache
+
+# GitHub serves README images through camo, which caches them. The streak
+# widget URL carries a `v=YYYYMMDD` cache buster; this workflow bumps it once
+# a day so the badge is fetched fresh instead of staying pinned to the day the
+# URL was first written.
+on:
+  schedule:
+    - cron: "17 4 * * *" # 04:17 UTC = 05:17 Europe/Berlin in winter
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-widget-cache
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Bump the cache buster in README.md
+        run: |
+          today="$(date -u +%Y%m%d)"
+          echo "cache buster: $today"
+          sed -i -E "s/([?&]v=)[0-9]{8}/\1${today}/g" README.md
+          count="$(grep -Eo 'v=[0-9]{8}' README.md | wc -l)"
+          echo "cache busters found: $count"
+          test "$count" -gt 0
+          git diff --stat
+
+      - name: Commit and push when the day changed
+        run: |
+          if git diff --quiet; then
+            echo "README.md already carries today's cache buster"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Refresh streak widget cache" -m "Co-authored-by: Ex Machina <ex-machina-ops@users.noreply.github.com>"
+          git push
